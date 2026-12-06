@@ -2632,6 +2632,9 @@
 		</Paragraph>
 		<Paragraph No="354">
 			<Text>Все молча стояли и смотрели на круги, расходившиеся по поверхности озера, но вдруг взошла луна и...</Text>
+			<Modifications>
+				<Death Value="Мэрри"/>
+			</Modifications>
 			<Options>
 				<Option Goto="187"/>
 			</Options>
