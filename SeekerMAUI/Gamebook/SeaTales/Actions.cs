@@ -1,7 +1,4 @@
 ﻿using SeekerMAUI.Gamebook.SeaTales.Parts;
-using System;
-using System.Collections.Generic;
-using System.Linq;
 
 namespace SeekerMAUI.Gamebook.SeaTales
 {

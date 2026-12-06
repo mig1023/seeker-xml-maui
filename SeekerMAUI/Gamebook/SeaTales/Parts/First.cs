@@ -1,5 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
 
 namespace SeekerMAUI.Gamebook.SeaTales.Parts
 {
@@ -7,7 +6,7 @@ namespace SeekerMAUI.Gamebook.SeaTales.Parts
     {
         public List<string> Status()
         {
-            string negativ = Character.Protagonist.Heat < 0 ? "—" : String.Empty;
+            string negativ = Character.Protagonist.Heat < 0 ? "-" : String.Empty;
             return new List<string> { $"Теплота: {negativ}{Math.Abs(Character.Protagonist.Heat)} ℃" };
         }
 
