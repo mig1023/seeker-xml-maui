@@ -760,5 +760,15 @@
 				<Option Goto="599" Text="чтобы выбрать локацию"/>
 			</Options>
 		</Paragraph>
+		<Paragraph No="105">
+			<Text>Что Лейсе осмотреть в гостиной? В комнате есть ноутбук, журнальный столик, ближний диван и дальний диван - или лучше прекратить осмотр?</Text>
+			<Options>
+				<Option Goto="204" Text="Ноутбук"/>
+				<Option Goto="663" Text="Журнальный столик"/>
+				<Option Goto="772" Text="Ближний диван"/>
+				<Option Goto="209" Text="Дальний диван"/>
+				<Option Goto="97" Text="Прекратить осмотр"/>
+			</Options>
+		</Paragraph>
 	</Paragraphs>
 </Gamebook>
