@@ -702,5 +702,13 @@
 				<Option Goto="560" Text="Далее"/>
 			</Options>
 		</Paragraph>
+		<Paragraph No="97">
+			<Text>Лейса находится на первом этаже, в гостиной, а неподалёку - кухня и столовая открытой планировки. Что ей делать дальше: осмотреть комнату, пройти на кухню или выйти на улицу?</Text>
+			<Options>
+				<Option Goto="105" Text="Осмотреть комнату"/>
+				<Option Goto="621" Text="Пройти на кухню"/>
+				<Option Goto="131" Text="Выйти на улицу"/>
+			</Options>
+		</Paragraph>
 	</Paragraphs>
 </Gamebook>
