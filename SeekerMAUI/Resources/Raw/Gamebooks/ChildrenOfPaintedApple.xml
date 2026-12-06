@@ -489,5 +489,23 @@
 				<Option Goto="374" Text="Войти в дверь"/>
 			</Options>
 		</Paragraph>
+		<Paragraph No="68">
+			<Text>H ПОЛИЦЕЙСКИЙ УЧАСТОК ХЕНДЕРСОНА\n\nВы стоите в помещении полицейского участка Хендерсона. Куда направиться дальше?</Text>
+			<Options>
+				<Option Goto="473" Text="Зал брифингов и совещаний"/>
+				<Option Goto="704" Text="Кафетерий и спортзал"/>
+				<Option Goto="389" Text="Кабинет капитана"/>
+				<Option Goto="62" Text="Комната связи и отчётности"/>
+				<Option Goto="302" Text="Кабинеты детективов"/>
+				<Option Goto="29" Text="Комната вещественных доказательств"/>
+				<Option Goto="214" Text="Комнаты для допросов и КПЗ"/>
+				<Option Goto="90" Text="Раздевалка"/>
+				<Option Goto="379" Text="Медицинская и криминалистическая лаборатория"/>
+				<Option Goto="740" Text="Открытая курилка"/>
+				<Option Goto="354" Text="Приёмная"/>
+				<Option Goto="309" Text="Архив и кладовая"/>
+				<Option Goto="780" Text="Гараж участка"/>
+			</Options>
+		</Paragraph>
 	</Paragraphs>
 </Gamebook>
