@@ -841,5 +841,13 @@
 				<Option Goto="777" Text="Поговорить о том, как вы когда-то слились разумом с Делилой"/>
 			</Options>
 		</Paragraph>
+		<Paragraph No="116">
+			<Text>- Da, - отвечаете вы. Медсестра смотрит на вас с подозрением.\n\n- Вы русский? - говорит она. - Значит, вы не из Новой Зеландии? Что вы ответите - «Non», «Net» или «Nein»?</Text>
+			<Options>
+				<Option Goto="152" Text="Ответить «Non»"/>
+				<Option Goto="357" Text="Ответить «Net»"/>
+				<Option Goto="737" Text="Ответить «Nein»"/>
+			</Options>
+		</Paragraph>
 	</Paragraphs>
 </Gamebook>
