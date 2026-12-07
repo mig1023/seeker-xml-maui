@@ -1216,5 +1216,12 @@
 				<Option Goto="308" Text="Если же такого ключевого слова у вас нет или вы решаете блокнот не читать"/>
 			</Options>
 		</Paragraph>
+		<Paragraph No="171">
+			<Text>У вас есть ключевое слово REFLECT?</Text>
+			<Options>
+				<Option Goto="649" Text="Если да"/>
+				<Option Goto="291" Text="Если нет"/>
+			</Options>
+		</Paragraph>
 	</Paragraphs>
 </Gamebook>
