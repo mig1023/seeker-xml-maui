@@ -2060,5 +2060,11 @@
 				<Option Goto="231" Text="Если нет"/>
 			</Options>
 		</Paragraph>
+		<Paragraph No="292">
+			<Text>Лейса снова обыскивает кухонные шкафчики, заглядывая и в маленький настенный холодильник. Больше ничего интересного ей не попадается.</Text>
+			<Options>
+				<Option Goto="560" Text="Далее"/>
+			</Options>
+		</Paragraph>
 	</Paragraphs>
 </Gamebook>
