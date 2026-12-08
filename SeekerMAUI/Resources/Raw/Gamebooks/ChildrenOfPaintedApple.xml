@@ -1878,5 +1878,11 @@
 				<Option Goto="551" Text="Далее"/>
 			</Options>
 		</Paragraph>
+		<Paragraph No="266">
+			<Text>Вы снова выдвигаете незапертый средний ящик, но, как и в прошлый раз, когда вы его проверяли, внутри по-прежнему ничего нового нет.\n\n* Прибавьте 1 к СВЕРХЪЕСТЕСТВЕННОМУ СВИДЕТЕЛЮ.</Text>
+			<Options>
+				<Option Goto="672" Text="Далее"/>
+			</Options>
+		</Paragraph>
 	</Paragraphs>
 </Gamebook>
