@@ -2871,5 +2871,17 @@
 				<Option Goto="603" Text="Оставить унитаз в покое"/>
 			</Options>
 		</Paragraph>
+		<Paragraph No="413">
+			<Text>Что Лейса осмотрит в спальне? Решать вам.</Text>
+			<Options>
+				<Option Goto="685" Text="Осмотреть книжную полку"/>
+				<Option Goto="320" Text="Осмотреть кровать"/>
+				<Option Goto="441" Text="Осмотреть изголовье кровати"/>
+				<Option Goto="164" Text="Осмотреть тумбочку у кровати"/>
+				<Option Goto="129" Text="Осмотреть картину"/>
+				<Option Goto="36" Text="Осмотреть зеркало"/>
+				<Option Goto="536" Text="Прекратить осмотр"/>
+			</Options>
+		</Paragraph>
 	</Paragraphs>
 </Gamebook>
