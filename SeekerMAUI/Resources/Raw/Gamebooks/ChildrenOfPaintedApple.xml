@@ -2534,5 +2534,13 @@
 				<Option Goto="232" Text="Далее"/>
 			</Options>
 		</Paragraph>
+		<Paragraph No="364">
+			<Text>Коридор несколько раз поворачивает и петляет, а потом упирается в очередную развилку. Прямо перед вами есть ещё и дверь.\n\nПовернуть налево, повернуть направо или пройти в дверь?</Text>
+			<Options>
+				<Option Goto="418" Text="Повернуть налево"/>
+				<Option Goto="401" Text="Повернуть направо"/>
+				<Option Goto="219" Text="Пройти в дверь"/>
+			</Options>
+		</Paragraph>
 	</Paragraphs>
 </Gamebook>
