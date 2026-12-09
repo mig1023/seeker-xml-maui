@@ -2930,5 +2930,12 @@
 				<Option Goto="243" Text="Далее"/>
 			</Options>
 		</Paragraph>
+		<Paragraph No="421">
+			<Text>Оставили ли вы Маю в комнате наблюдения?</Text>
+			<Options>
+				<Option Goto="295" Text="Если да"/>
+				<Option Goto="650" Text="Иначе - отправиться"/>
+			</Options>
+		</Paragraph>
 	</Paragraphs>
 </Gamebook>
