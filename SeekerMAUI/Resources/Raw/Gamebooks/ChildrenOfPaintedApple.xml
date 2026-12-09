@@ -2909,5 +2909,12 @@
 				<Gameover/>
 			</Options>
 		</Paragraph>
+		<Paragraph No="418">
+			<Text>Коридор ещё несколько пролётов петляет и поворачивает, пока не упирается в очередную развилку.\n\nПовернуть налево или направо?</Text>
+			<Options>
+				<Option Goto="401" Text="Повернуть налево"/>
+				<Option Goto="436" Text="Повернуть направо"/>
+			</Options>
+		</Paragraph>
 	</Paragraphs>
 </Gamebook>
