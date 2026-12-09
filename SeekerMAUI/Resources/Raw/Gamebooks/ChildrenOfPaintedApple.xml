@@ -2765,5 +2765,12 @@
 				<Gameover/>
 			</Options>
 		</Paragraph>
+		<Paragraph No="398">
+			<Text>У вас есть ключевое слово VANGUARD?</Text>
+			<Options>
+				<Option Goto="408" Text="Если да"/>
+				<Option Goto="744" Text="Нет"/>
+			</Options>
+		</Paragraph>
 	</Paragraphs>
 </Gamebook>
