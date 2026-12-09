@@ -2891,5 +2891,11 @@
 				<Option Goto="599" Text="Выбрать локацию"/>
 			</Options>
 		</Paragraph>
+		<Paragraph No="415">
+			<Text>- Если бы я собиралась что-нибудь спрятать, я бы зашвырнула это под коврик в ванной! - объявляет Лейса. Она приподнимает коврик с пола, но под ним ничего нет.\n\n- Чёрт!</Text>
+			<Options>
+				<Option Goto="603" Text="Далее"/>
+			</Options>
+		</Paragraph>
 	</Paragraphs>
 </Gamebook>
