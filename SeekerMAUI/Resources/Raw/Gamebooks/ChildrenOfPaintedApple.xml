@@ -2673,5 +2673,11 @@
 				<Option Goto="186" Text="Далее"/>
 			</Options>
 		</Paragraph>
+		<Paragraph No="384">
+			<Text>Лейса с минуту разглядывает унитаз, а потом отворачивается.\n\n- Вы ведь не собираетесь... - начинаете вы.\n\n- Нет уж, я больше не стану обыскивать этот унитаз! - отвечает Лейса.</Text>
+			<Options>
+				<Option Goto="603" Text="Далее"/>
+			</Options>
+		</Paragraph>
 	</Paragraphs>
 </Gamebook>
