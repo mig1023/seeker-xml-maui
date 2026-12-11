@@ -4256,5 +4256,11 @@
 				<Option Goto="609" Text="Двинуться дальше"/>
 			</Options>
 		</Paragraph>
+		<Paragraph No="609">
+			<Text>Лейса ещё раз перерывает ящик прикроватной тумбочки, но на этот раз не находит там ничего интересного.</Text>
+			<Options>
+				<Option Goto="413" Text="Далее"/>
+			</Options>
+		</Paragraph>
 	</Paragraphs>
 </Gamebook>
