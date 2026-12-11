@@ -3712,5 +3712,11 @@
 				<Option Goto="265" Text="Далее"/>
 			</Options>
 		</Paragraph>
+		<Paragraph No="534">
+			<Text>Лейса пытается отпереть дверь ключом, который нашла внизу, под ковриком у входной двери.\n\n- Не-а, не подходит, - говорит она со вздохом.</Text>
+			<Options>
+				<Option Goto="642" Text="Далее"/>
+			</Options>
+		</Paragraph>
 	</Paragraphs>
 </Gamebook>
