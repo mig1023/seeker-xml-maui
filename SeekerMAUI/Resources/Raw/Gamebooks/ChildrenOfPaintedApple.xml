@@ -4212,5 +4212,15 @@
 				<Option Goto="111" Text="Спуститься по склону"/>
 			</Options>
 		</Paragraph>
+		<Paragraph No="603">
+			<Text>Осмотр ванной комнаты ещё не закончен. Что Лейсе осмотреть в ней?</Text>
+			<Options>
+				<Option Goto="662" Text="Осмотреть ванну"/>
+				<Option Goto="415" Text="Осмотреть коврик у ванны"/>
+				<Option Goto="710" Text="Осмотреть шкафчик с зеркалом"/>
+				<Option Goto="205" Text="Осмотреть унитаз"/>
+				<Option Goto="208" Text="Прекратить осмотр"/>
+			</Options>
+		</Paragraph>
 	</Paragraphs>
 </Gamebook>
