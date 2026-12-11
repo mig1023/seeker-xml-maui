@@ -3887,5 +3887,17 @@
 				<Gameover/>
 			</Options>
 		</Paragraph>
+		<Paragraph No="560">
+			<Text>Что Лейса должна осмотреть в столовой и на кухне, а что пропустить, прежде чем двинуться дальше?</Text>
+			<Options>
+				<Option Goto="183" Text="Осмотреть кухонные шкафы"/>
+				<Option Goto="425" Text="Осмотреть кухонный ящик"/>
+				<Option Goto="611" Text="Осмотреть скамью"/>
+				<Option Goto="774" Text="Осмотреть стулья"/>
+				<Option Goto="119" Text="Осмотреть печь"/>
+				<Option Goto="193" Text="Осмотреть стол"/>
+				<Option Goto="621" Text="Прекратить осмотр"/>
+			</Options>
+		</Paragraph>
 	</Paragraphs>
 </Gamebook>
