@@ -4498,5 +4498,13 @@
 				<Option Goto="338" Text="Позволить Белинде говорить самой"/>
 			</Options>
 		</Paragraph>
+		<Paragraph No="644">
+			<Text>- Oui, - отвечаете вы. Медсестра смотрит на вас с подозрением.\n\n- Вы француз? - говорит она. - Значит, вы не из Новой Зеландии? Ответить Non, Net или Nein?</Text>
+			<Options>
+				<Option Goto="152" Text="Ответить Non"/>
+				<Option Goto="357" Text="Ответить Net"/>
+				<Option Goto="737" Text="Ответить Nein"/>
+			</Options>
+		</Paragraph>
 	</Paragraphs>
 </Gamebook>
