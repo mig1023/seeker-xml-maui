@@ -4621,5 +4621,11 @@
 				<Option Goto="512" Text="Иначе"/>
 			</Options>
 		</Paragraph>
+		<Paragraph No="662">
+			<Text>Лейса внимательно изучает ванну и даже заглядывает за неё. Поражается тому, до чего та чистая, но больше ничего интересного здесь не находит.</Text>
+			<Options>
+				<Option Goto="603" Text="Далее"/>
+			</Options>
+		</Paragraph>
 	</Paragraphs>
 </Gamebook>
