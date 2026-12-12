@@ -4972,5 +4972,22 @@
 				<Option Goto="330" Text="Далее"/>
 			</Options>
 		</Paragraph>
+		<Paragraph No="713">
+			<Text>Вы оглядываете спальню, чтобы понять, какие есть варианты. Исследовать здесь можно несколько вещей - с чего начнёте?</Text>
+			<Options>
+				<Option Goto="46" Text="Осмотреть кровать"/>
+				<Option Goto="126" Text="Осмотреть туалетный столик"/>
+				<Option Goto="526" Text="Осмотреть настольные часы"/>
+				<Option Goto="492" Text="Осмотреть комод с выдвижными ящиками"/>
+				<Option Goto="718" Text="Осмотреть сундук"/>
+				<Option Goto="375" Text="Осмотреть шкафы"/>
+				<Option Goto="258" Text="Осмотреть портьеры"/>
+				<Option Goto="174" Text="Осмотреть девушку"/>
+				<Option Goto="138" Text="Осмотреть висячие замки"/>
+				<Option Goto="508" Text="Осмотреть дверь"/>
+				<Option Goto="764" Text="Осмотреть подвесные светильники"/>
+				<Option Goto="13" Text="Или осмотреть вентиляционныерешётки"/>
+			</Options>
+		</Paragraph>
 	</Paragraphs>
 </Gamebook>
