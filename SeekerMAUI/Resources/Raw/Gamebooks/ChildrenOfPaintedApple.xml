@@ -4481,5 +4481,14 @@
 				<Option Goto="557" Text="Далее"/>
 			</Options>
 		</Paragraph>
+		<Paragraph No="642">
+			<Text>Иначе читайте дальше.\n\nЛейса на втором этаже, стоит прямо перед входной дверью, ведущей в спальню. Что ей делать дальше - попробовать открыть дверь или спуститься вниз?</Text>
+			<Options>
+				<Option Goto="540" Text="У вас есть ключевое слово BINGO? Если да"/>
+				<Option Goto="426" Text="Если нет, но у вас есть ключевое слово SESAME"/>
+				<Option Goto="534" Text="Попробовать открыть дверь"/>
+				<Option Goto="131" Text="Спуститься вниз"/>
+			</Options>
+		</Paragraph>
 	</Paragraphs>
 </Gamebook>
