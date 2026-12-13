@@ -94,7 +94,7 @@ namespace SeekerMAUI.Output
             Button additionButton = new Button
             {
                 Text = text.ToUpper(),
-                BackgroundColor = (String.IsNullOrEmpty(color) ? Colors .LightGray : Color.FromHex(color)),
+                BackgroundColor = (String.IsNullOrEmpty(color) ? Colors.LightGray : Color.FromHex(color)),
                 FontFamily = Interface.TextFontFamily(standart: true),
                 LineBreakMode = LineBreakMode.WordWrap,
             };

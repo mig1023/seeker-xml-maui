@@ -7,8 +7,9 @@
 		</Copyright>
 		<Styles>
 			<Main Value="93215f"/>
-			<Continue Value="с36277"/>
+			<Continue Value="c36277"/>
 			<System Value="772963"/>
+			<SystemFont Value="ffffff"/>
 		</Styles>
 		<Default>
 			<HideDisabledOption/>
