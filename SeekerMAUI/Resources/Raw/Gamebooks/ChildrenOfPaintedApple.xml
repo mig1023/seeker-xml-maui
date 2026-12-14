@@ -1036,8 +1036,8 @@
 		<Paragraph No="137">
 			<Text>У вас есть ключевое слово PARTIAL?</Text>
 			<Options>
-				<Option Goto="466" Text="Если да"/>
-				<Option Goto="762" Text="Иначе - отправиться"/>
+				<Option Goto="466" Text="Да"/>
+				<Option Goto="762" Text="Нет"/>
 			</Options>
 		</Paragraph>
 		<Paragraph No="138">
