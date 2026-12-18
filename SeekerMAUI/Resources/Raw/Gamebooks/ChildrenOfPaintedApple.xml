@@ -2172,8 +2172,8 @@
 		<Paragraph No="291">
 			<Text>У вас есть ключевое слово OKIMI?</Text>
 			<Options>
-				<Option Goto="779" Text="Если да"/>
-				<Option Goto="231" Text="Если нет"/>
+				<Option Goto="779" Text="Да"/>
+				<Option Goto="231" Text="Нет"/>
 			</Options>
 		</Paragraph>
 		<Paragraph No="292">
