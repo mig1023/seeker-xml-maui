@@ -3956,7 +3956,7 @@
 		<Paragraph No="552">
 			<Text>Лейса ещё раз обшаривает песочного цвета диван, но не находит там больше ничего интересного.</Text>
 			<Options>
-				<Option Goto="105" Text="Далее"/>
+				<Option Goto="105"/>
 			</Options>
 		</Paragraph>
 		<Paragraph No="553">
