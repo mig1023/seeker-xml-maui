@@ -5511,7 +5511,7 @@
 		<Paragraph No="774">
 			<Text>Лейса внимательно изучает каркас кресел и заглядывает под каждое из них, но не находит там ничего интересного.</Text>
 			<Options>
-				<Option Goto="560" Text="Далее"/>
+				<Option Goto="560"/>
 			</Options>
 		</Paragraph>
 		<Paragraph No="775">
