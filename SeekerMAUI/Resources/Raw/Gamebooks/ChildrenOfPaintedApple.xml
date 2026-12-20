@@ -2584,11 +2584,10 @@
 			</Options>
 		</Paragraph>
 		<Paragraph No="353">
-			<Text>353.</Text>
 			<Options>
-				<Option Goto="536" Text="У вас есть ключевое слово BROKEN? Если да"/>
-				<Option Goto="686" Text="Если нет, но у вас есть хотя бы одно из ключевых слов PIPE, LENS или MONO"/>
-				<Option Goto="536" Text="Если ни одного из этих ключевых слов у вас нет"/>
+				<Option Goto="536" Text="У вас есть ключевое слово BROKEN"/>
+				<Option Goto="686" Text="У вас есть хотя бы одно из ключевых слов PIPE, LENS или MONO"/>
+				<Option Goto="536" Text="Ни одного из этих ключевых слов у вас нет"/>
 			</Options>
 		</Paragraph>
 		<Paragraph No="354">
