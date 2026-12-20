@@ -4994,7 +4994,7 @@
 		<Paragraph No="699">
 			<Text>Вы вводите данные, необходимые для того, чтобы выставить лифты в нужное положение.\n\n^ Запишите ключевое слово HALL.</Text>
 			<Options>
-				<Option Goto="651" Text="Далее"/>
+				<Option Goto="651"/>
 			</Options>
 		</Paragraph>
 		<Paragraph No="700">
