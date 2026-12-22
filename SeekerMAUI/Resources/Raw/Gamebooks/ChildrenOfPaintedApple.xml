@@ -3081,8 +3081,8 @@
 		<Paragraph No="421">
 			<Text>Оставили ли вы Маю в комнате наблюдения?</Text>
 			<Options>
-				<Option Goto="295" Text="Если да"/>
-				<Option Goto="650" Text="Иначе - отправиться"/>
+				<Option Goto="295" Text="Да"/>
+				<Option Goto="650" Text="Нет"/>
 			</Options>
 		</Paragraph>
 		<Paragraph No="422">
