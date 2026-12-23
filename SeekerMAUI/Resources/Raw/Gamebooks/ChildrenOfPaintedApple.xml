@@ -5150,8 +5150,8 @@
 		<Paragraph No="706">
 			<Text>Вы оставили Кору в комнате наблюдения?</Text>
 			<Options>
-				<Option Goto="452" Text="Если да"/>
-				<Option Goto="411" Text="В противном случае"/>
+				<Option Goto="452" Text="Да"/>
+				<Option Goto="411" Text="Нет"/>
 			</Options>
 		</Paragraph>
 		<Paragraph No="707">
