@@ -5213,7 +5213,7 @@
 				<Option Goto="138" Text="Осмотреть висячие замки"/>
 				<Option Goto="508" Text="Осмотреть дверь"/>
 				<Option Goto="764" Text="Осмотреть подвесные светильники"/>
-				<Option Goto="13" Text="Или осмотреть вентиляционныерешётки"/>
+				<Option Goto="13" Text="Осмотреть вентиляционные решётки"/>
 			</Options>
 		</Paragraph>
 		<Paragraph No="714">
