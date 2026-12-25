@@ -5428,8 +5428,8 @@
 		<Paragraph No="744">
 			<Text>У вас есть ключевое слово GENIUS?</Text>
 			<Options>
-				<Option Goto="464" Text="Если да"/>
-				<Option Goto="59" Text="Иначе"/>
+				<Option Goto="464" Text="Да"/>
+				<Option Goto="59" Text="Нет"/>
 			</Options>
 		</Paragraph>
 		<Paragraph No="745">
