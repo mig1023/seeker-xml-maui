@@ -2040,7 +2040,10 @@
 			</Options>
 		</Paragraph>
 		<Paragraph No="267">
-			<Text>H ЗЕРКАЛЬНЫЙ ДОМ МИРИАМ\n\nУ вас есть какое-либо из следующих ключевых слов?</Text>
+			<Texts>
+				<Text Style="Bold, Center">ЗЕРКАЛЬНЫЙ ДОМ МИРИАМ</Text>
+				<Text>У вас есть какое-либо из следующих ключевых слов?</Text>
+			</Texts>
 			<Options>
 				<Option Goto="695" Text="NARI"/>
 				<Option Goto="607" Text="SHIMA">
