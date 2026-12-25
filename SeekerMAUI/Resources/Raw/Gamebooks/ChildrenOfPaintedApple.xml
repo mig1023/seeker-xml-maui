@@ -230,7 +230,10 @@
 			</Options>
 		</Paragraph>
 		<Paragraph No="29">
-			<Text>H КОМНАТА ВЕЩЕСТВЕННЫХ ДОКАЗАТЕЛЬСТВ\n\nЕсть ли у вас одно из следующих ключевых слов?</Text>
+			<Texts>
+				<Text Style="Bold, Center">КОМНАТА ВЕЩЕСТВЕННЫХ ДОКАЗАТЕЛЬСТВ</Text>
+				<Text>Есть ли у вас одно из следующих ключевых слов?</Text>
+			</Texts>
 			<Options>
 				<Option Goto="503" Text="Ключевое слово D4SISKE"/>
 				<Option Goto="184" Text="Ключевое слово D4INSULIN">
