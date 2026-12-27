@@ -1399,8 +1399,8 @@
 		<Paragraph No="171">
 			<Text>У вас есть ключевое слово REFLECT?</Text>
 			<Options>
-				<Option Goto="649" Text="Да"/>
-				<Option Goto="291" Text="Нет"/>
+				<Option Goto="649" Text="Да" Availability="REFLECT"/>
+				<Option Goto="291" Text="Нет" Availability="!REFLECT"/>
 			</Options>
 		</Paragraph>
 		<Paragraph No="172">
