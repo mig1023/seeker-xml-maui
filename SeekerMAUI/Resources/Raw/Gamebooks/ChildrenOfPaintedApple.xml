@@ -1392,7 +1392,7 @@
 		<Paragraph No="170">
 			<Text>У вас есть ключевое слово NOTEBOOK?</Text>
 			<Options>
-				<Option Goto="311" Text="Да и вы хотите прочитать блокнот"/>
+				<Option Goto="311" Text="Да и вы хотите прочитать блокнот" Availability="NOTEBOOK"/>
 				<Option Goto="308" Text="Такого ключевого слова у вас нет или вы решаете блокнот не читать"/>
 			</Options>
 		</Paragraph>
