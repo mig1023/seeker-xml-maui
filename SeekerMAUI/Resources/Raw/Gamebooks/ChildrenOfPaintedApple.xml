@@ -1895,8 +1895,8 @@
 		<Paragraph No="231">
 			<Text>У вас есть ключевое слово MUK?</Text>
 			<Options>
-				<Option Goto="64" Text="Да"/>
-				<Option Goto="731" Text="Нет"/>
+				<Option Goto="64" Text="Да" Availability="MUK"/>
+				<Option Goto="731" Text="Нет" Availability="!MUK"/>
 			</Options>
 		</Paragraph>
 		<Paragraph No="232">
