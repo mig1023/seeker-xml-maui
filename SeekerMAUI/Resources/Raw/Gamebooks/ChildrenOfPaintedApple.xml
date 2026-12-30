@@ -3193,8 +3193,8 @@
 		<Paragraph No="398">
 			<Text>У вас есть ключевое слово VANGUARD?</Text>
 			<Options>
-				<Option Goto="408" Text="Да"/>
-				<Option Goto="744" Text="Нет"/>
+				<Option Goto="408" Text="Да" Availability="VANGUARD"/>
+				<Option Goto="744" Text="Нет" Availability="!VANGUARD"/>
 			</Options>
 		</Paragraph>
 		<Paragraph No="399">
