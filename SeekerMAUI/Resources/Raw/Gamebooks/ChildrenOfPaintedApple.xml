@@ -2836,9 +2836,9 @@
 		</Paragraph>
 		<Paragraph No="353">
 			<Options>
-				<Option Goto="536" Text="У вас есть ключевое слово BROKEN"/>
-				<Option Goto="686" Text="У вас есть хотя бы одно из ключевых слов PIPE, LENS или MONO"/>
-				<Option Goto="536" Text="Ни одного из этих ключевых слов у вас нет"/>
+				<Option Goto="536" Text="У вас есть ключевое слово BROKEN" Availability="BROKEN"/>
+				<Option Goto="686" Text="У вас есть хотя бы одно из ключевых слов PIPE, LENS или MONO" Availability="PIPE|LENS|MONO"/>
+				<Option Goto="536" Text="Ни одного из этих ключевых слов у вас нет" Availability="!PIPE, !LENS, !MONO"/>
 			</Options>
 		</Paragraph>
 		<Paragraph No="354">
