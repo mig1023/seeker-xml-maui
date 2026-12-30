@@ -3259,12 +3259,12 @@
 		</Paragraph>
 		<Paragraph No="407">
 			<Options>
-				<Option Goto="394" Text="У вас есть ключевое слово HOLO"/>
-				<Option Goto="150" Text="У вас есть ключевое слово STEPS"/>
-				<Option Goto="132" Text="У вас есть ключевое слово CRANK">
+				<Option Goto="394" Text="У вас есть ключевое слово HOLO" Availability="HOLO"/>
+				<Option Goto="150" Text="У вас есть ключевое слово STEPS" Availability="STEPS"/>
+				<Option Goto="132" Text="У вас есть ключевое слово CRANK" Availability="CRANK">
 					<Text>Иначе читайте дальше.\n\nВы запрокидываете голову и смотрите вверх, пытаясь догадаться, для чего может служить панель в потолке. Прямо под ней, в стене, есть небольшое отверстие в форме полумесяца. Даже если встать на мебель, чтобы дотянуться до него, похоже, что открыть панель прямо сейчас не выйдет, поэтому остаётся лишь осмотреться в других местах.</Text>
 				</Option>
-				<Option Goto="734"/>
+				<Option Goto="734" Availability="!HOLO, !STEPS, !CRANK"/>
 			</Options>
 		</Paragraph>
 		<Paragraph No="408">
