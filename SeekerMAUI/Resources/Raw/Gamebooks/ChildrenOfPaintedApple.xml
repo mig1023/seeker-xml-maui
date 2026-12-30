@@ -3125,10 +3125,10 @@
 		<Paragraph No="389">
 			<Text Style="Bold, Center">КАБИНЕТ КАПИТАНА</Text>
 			<Options>
-				<Option Goto="284" Text="У вас есть ключевое слово D4HAMMOND">
+				<Option Goto="284" Text="У вас есть ключевое слово D4HAMMOND" Availability="D4HAMMOND">
 					<Text>Если нет - читайте дальше.\n\nДверь в кабинет капитана сейчас закрыта, и не понять, есть ли внутри кто-нибудь. Никаких причин входить прямо сейчас у вас нет, поэтому вы идёте дальше по коридору.</Text>
 				</Option>
-				<Option Goto="68"/>
+				<Option Goto="68" Availability="!D4HAMMOND"/>
 			</Options>
 		</Paragraph>
 		<Paragraph No="390">
