@@ -5060,8 +5060,8 @@
 		<Paragraph No="631">
 			<Text>У вас есть ключевое слово NOPETE?</Text>
 			<Options>
-				<Option Goto="224" Text="Да"/>
-				<Option Goto="303" Text="Нет"/>
+				<Option Goto="224" Text="Да" Availability="NOPETE"/>
+				<Option Goto="303" Text="Нет" Availability="!NOPETE"/>
 			</Options>
 		</Paragraph>
 		<Paragraph No="632">
