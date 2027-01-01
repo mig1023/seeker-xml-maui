@@ -5247,8 +5247,8 @@
 				<Text>С тех пор как отряд покинул убежище, прошёл час, и все уже разошлись по своим позициям. Но прежде чем делать что-либо ещё, нужно попасть внутрь Хризалиды.\n\nУ вас есть ключевое слово TRASH?</Text>
 			</Texts>
 			<Options>
-				<Option Goto="133" Text="Да"/>
-				<Option Goto="371" Text="Нет"/>
+				<Option Goto="133" Text="Да" Availability="TRASH"/>
+				<Option Goto="371" Text="Нет" Availability="!TRASH"/>
 			</Options>
 		</Paragraph>
 		<Paragraph No="656">
