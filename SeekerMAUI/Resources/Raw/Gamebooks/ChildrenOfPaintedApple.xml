@@ -6165,8 +6165,8 @@
 		<Paragraph No="778">
 			<Text>Вы возвращаетесь в убежище, где Майя и Бекки встречают вас поздравлениями с удачно выполненной работой. Карты памяти, с которых вы скачивали данные мейнфрейма, переходят к ним, и вы садитесь в гостиной, чтобы насладиться холодным напитком.\n\nУ вас есть ключевое слово HELPFUL?</Text>
 			<Options>
-				<Option Goto="507" Text="Да"/>
-				<Option Goto="398" Text="Нет"/>
+				<Option Goto="507" Text="Да" Availability="HELPFUL"/>
+				<Option Goto="398" Text="Нет" Availability="!HELPFUL"/>
 			</Options>
 		</Paragraph>
 		<Paragraph No="779">
