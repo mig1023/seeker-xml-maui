@@ -6066,10 +6066,10 @@
 		</Paragraph>
 		<Paragraph No="764">
 			<Options>
-				<Option Goto="630" Text="У вас есть ключевое слово SUNSET">
+				<Option Goto="630" Text="У вас есть ключевое слово SUNSET" Availability="SUNSET">
 					<Text>Иначе читайте дальше.\n\nВы смотрите вверх на подвесные лампы, стараясь при этом не вглядываться прямо в яркие лампочки. Похоже, перед вами самые обычные лампы тёплого света, и ничего особенного в них нет - ни в форме, ни в свечении.</Text>
 				</Option>
-				<Option Goto="713"/>
+				<Option Goto="713" Availability="!SUNSET"/>
 			</Options>
 		</Paragraph>
 		<Paragraph No="765">
