@@ -5616,8 +5616,8 @@
 		<Paragraph No="705">
 			<Text>У вас есть ключевое слово SCALPEL?</Text>
 			<Options>
-				<Option Goto="212" Text="Да"/>
-				<Option Goto="606" Text="Нет"/>
+				<Option Goto="212" Text="Да" Availability="SCALPEL"/>
+				<Option Goto="606" Text="Нет" Availability="!SCALPEL"/>
 			</Options>
 		</Paragraph>
 		<Paragraph No="706">
