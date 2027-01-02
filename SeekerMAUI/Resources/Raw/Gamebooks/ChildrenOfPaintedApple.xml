@@ -5916,6 +5916,7 @@
 		</Paragraph>
 		<Paragraph No="743">
 			<Text>Вы вводите данные, необходимые для того, чтобы выставить лифты в нужное положение.\n\n* Запишите ключевое слово HALL.</Text>
+			<Triggers>HALL</Triggers>
 			<Options>
 				<Option Goto="651"/>
 			</Options>
