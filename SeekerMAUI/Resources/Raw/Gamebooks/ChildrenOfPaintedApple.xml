@@ -5924,8 +5924,8 @@
 		<Paragraph No="744">
 			<Text>У вас есть ключевое слово GENIUS?</Text>
 			<Options>
-				<Option Goto="464" Text="Да"/>
-				<Option Goto="59" Text="Нет"/>
+				<Option Goto="464" Text="Да" Availability="GENIUS"/>
+				<Option Goto="59" Text="Нет" Availability="!GENIUS"/>
 			</Options>
 		</Paragraph>
 		<Paragraph No="745">
